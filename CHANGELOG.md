@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased · December 15, 2026
+## 1.1.2 - 2026-12-16
 
-- Require Pillow 13 for image processing. Python 3.11 or newer is now required.
+- Require Pillow 13 for image inspection and Python 3.11 or newer.
 
 ## [1.1.1] - 2026-10-19
 

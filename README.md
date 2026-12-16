@@ -1,6 +1,6 @@
 # Media Dimension Outlier Finder
 
-> ⭐ **Gold Star Project — v1.1.1**
+> ⭐ **Gold Star Project — v1.1.2**
 > I consider this project complete. Fixes, maintenance and good new ideas are still welcome.
 > [About Gold Stars](https://www.loganpendragonforge.com/open-source/?gold=1)
 >
@@ -89,3 +89,7 @@ metadata remains supplied explicitly, and outliers remain review aids.
 
 A failed stdout write or flush returns status 2 without a shutdown traceback,
 including a closed reader or a full output device.
+
+## Release 1.1.2
+
+Require Pillow 13 for image inspection and Python 3.11 or newer.
