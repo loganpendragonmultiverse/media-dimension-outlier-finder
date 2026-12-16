@@ -2,7 +2,7 @@
 
 Use an isolated Python environment and install `python -m pip install -e ".[dev]"`.
 Run `ruff format --check .`, `ruff check .`, `mypy src`, `pytest`, and `python -m build`.
-CI covers Python 3.10 and 3.14 on Linux, Windows, and macOS. Image tests use Pillow
+CI covers Python 3.11 and 3.14 on Linux, Windows, and macOS. Image tests use Pillow
 and tiny synthetic local PNG fixtures. Do not read a real media collection.
 
 ## 1.1.1 regressions
