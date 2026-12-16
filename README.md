@@ -23,7 +23,7 @@ The example documents the v1 input shape. Existing report files are never overwr
 
 ## Privacy and platforms
 
-The tool runs locally and does not upload input or include telemetry. Python 3.10 or newer is supported on Windows, macOS, and Linux.
+The tool runs locally and does not upload input or include telemetry. Python 3.11 or newer is supported on Windows, macOS, and Linux.
 
 ## Interpretation boundary
 

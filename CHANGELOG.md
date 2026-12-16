@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 15, 2026
+
+- Require Pillow 13 for image processing. Python 3.11 or newer is now required.
+
 ## [1.1.1] - 2026-10-19
 
 - Reject existing output symlinks explicitly before exclusive creation on every platform.

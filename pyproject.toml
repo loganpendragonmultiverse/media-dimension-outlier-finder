@@ -7,10 +7,10 @@ name = "media-dimension-outlier-finder"
 version = "1.1.1"
 description = "Detect unusual media dimensions, aspect ratios, durations, and sizes in a batch."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Logan Pendragon Multiverse" }]
-dependencies = ["Pillow>=11,<13"]
+dependencies = ["Pillow>=13.0.0,<14"]
 
 [project.optional-dependencies]
 dev = ["build>=1.3,<2", "mypy>=1.15,<3", "pytest>=8,<10", "pytest-cov>=6,<8", "ruff>=0.11,<1"]
@@ -23,10 +23,10 @@ where = ["src"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py311"
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.11"
 strict = true
 
 [tool.coverage.run]
